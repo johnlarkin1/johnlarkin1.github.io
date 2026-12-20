@@ -23,6 +23,12 @@ navigation: # Navigation links
 
 projects: # Projects dropdown links (external)
   - {
+      name: "Be Right Back",
+      link: "https://berightback.xyz/",
+      description: "Local-first macOS app for iMessage insights, analytics, deeper search, and more",
+      icon: "ghost",
+    }
+  - {
       name: "Tennis Scorigami",
       link: "https://www.tennis-scorigami.com/",
       description: "Exploring scorigamis for tennis",
